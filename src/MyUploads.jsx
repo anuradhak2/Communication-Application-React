@@ -1,4 +1,4 @@
-function    MyUploads() {
+function MyUploads() {
     return (
         <div>
             <h1>My Uploads</h1>
